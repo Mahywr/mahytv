@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070b18">
+<meta name="referrer" content="no-referrer">
+<title>MahyTV</title>
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="tv.css">
+</head>
+<body>
+<header>
+ <div class="brand"><svg viewBox="0 0 48 34" aria-hidden="true"><path d="M0 33V0h9l15 17L39 0h9v33H38V15L24 31 10 15v18Z" fill="#78f6e2"/><path d="M0 0h9l21.5 24-6.5 7Z" fill="#fff"/></svg>Mahy<span>TV</span></div>
+ <div class="time"><span id="day"></span><strong id="clock"></strong></div>
+</header>
+<main aria-label="MahyTV">
+ <a class="tile video" href="https://www.youtube.com/tv" id="youtube">
+  <div class="art">
+   <svg viewBox="0 0 140 100" aria-hidden="true"><path d="M136 18Q133 6 120 4C98 0 42 0 20 4Q7 6 4 18C-1 32-1 68 4 82Q7 94 20 96C42 100 98 100 120 96Q133 94 136 82C141 68 141 32 136 18" fill="#ff1434"/><path fill="white" d="M56 29v42l37-21Z"/></svg>
+  </div>
+  <div class="name">YouTube</div>
+ </a>
+ <a class="tile cinema" href="https://digimoviez.com/" id="movies">
+  <div class="art">
+   <svg viewBox="0 0 140 114" aria-hidden="true">
+    <defs><linearGradient id="gold" x2=".74" y2="1"><stop stop-color="#fff3b9"/><stop offset=".5" stop-color="#ffcb66"/><stop offset="1" stop-color="#ff913a"/></linearGradient></defs>
+    <g fill="url(#gold)"><path d="M19 42h102v51q0 13-13 13H32q-13 0-13-13Z"/>
+    <path transform="rotate(-11 19 36)" d="M19 36V25q0-7 7-7h88q7 0 7 7v11Z"/></g>
+    <path stroke="#542212" stroke-width="7" transform="rotate(-11 19 36)" d="M36 36l13-18m14 18 13-18m14 18 13-18"/>
+    <path fill="#542212" d="M59 56q-2-1-2 2v31q0 3 3 2l30-16q3-2 0-3Z"/>
+   </svg>
+  </div>
+  <div class="name">DigiMovies</div>
+ </a>
+ <button class="tile play" id="ps" aria-haspopup="dialog">
+  <div class="art">
+   <svg viewBox="0 0 180 120" aria-hidden="true">
+    <defs><linearGradient id="shell" x2=".2" y2="1"><stop stop-color="#fff"/><stop offset=".68" stop-color="#e4ecff"/><stop offset="1" stop-color="#7c9ed5"/></linearGradient></defs>
+    <path fill="#0c1631" d="M25 17Q90 5 155 17L169 96 133 78Q124 91 108 84H72Q56 91 47 78L10 96Z"/>
+    <path fill="url(#shell)" d="M35 13Q19 14 13 38C5 65 0 112 12 114Q20 116 32 99L47 76Q55 63 66 64L52 17Z M145 13Q161 14 167 38C175 65 180 112 168 114Q160 116 148 99L133 76Q125 63 114 64L128 17Z"/>
+    <path fill="#58baff" d="M52 17h76l-8 31q-1 5-7 6H67q-6-1-7-6Z"/>
+    <path fill="url(#shell)" d="M54 16q36-4 72 0l-9 31H63Z"/>
+    <g fill="#425379"><path d="M28 42h9v-9h8v9h9v8h-9v9h-8v-9h-9Z"/><circle cx="139" cy="34" r="4.6"/><circle cx="139" cy="57" r="4.6"/><circle cx="127" cy="46" r="4.6"/><circle cx="151" cy="46" r="4.6"/></g>
+    <g fill="#172540" stroke="#5e7194" stroke-width="2"><circle cx="61" cy="70" r="10"/><circle cx="119" cy="70" r="10"/></g>
+    <path fill="#bbd4ff" d="M86 66h8v6h-8Z"/>
+   </svg>
+  </div>
+  <div class="name">PS5</div>
+ </button>
+</main>
+<footer>
+ <span><b>‹</b><b>›</b> Move</span><span><b class="ok">OK</b> Open</span>
+ <button id="full" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Full screen</span></button>
+</footer>
+<div id="overlay" hidden>
+ <section role="dialog" aria-modal="true" aria-labelledby="prompt">
+  <div class="label">PLAYSTATION 5</div>
+  <h1 id="prompt">Switch to your PS5</h1>
+  <p id="tip"></p>
+  <p id="remember">Remember a port on this TV</p>
+  <div id="ports"><button>HDMI 1</button><button>HDMI 2</button><button>HDMI 3</button></div>
+  <button id="close">Back to MahyTV</button>
+ </section>
+</div>
+<script src="tv.js"></script>
+</body></html>

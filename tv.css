@@ -1,0 +1,45 @@
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;color:white;font:1.5vw Arial,Helvetica,sans-serif;background:#060c1c url(dusk.jpg) center center/cover no-repeat;height:100vh;overflow:hidden;user-select:none;-webkit-user-select:none}
+button,a{font:inherit;color:inherit;text-decoration:none;cursor:pointer;border:0;background:none;padding:0;-webkit-tap-highlight-color:transparent}
+header,.brand,.time,main,footer,footer span,#full,#ports{display:flex;align-items:center}
+header,main,footer{position:absolute;left:7%;width:86%}
+header{top:7%;justify-content:space-between}
+.brand{font-size:2.45vw;font-weight:700;letter-spacing:-.12vw}
+.brand span{color:#78f6e2}.brand svg{width:3.55vw;margin-right:.87vw}
+.time{font-size:1.32vw;color:#c8d3e7}
+#clock{margin-left:1.48vw;padding-left:1.48vw;border-left:1px solid #506179;color:#fff;font-size:1.66vw;letter-spacing:.02vw}
+main{top:48%;transform:translateY(-50%);justify-content:space-between}
+.tile{width:31%;height:20.2vw;position:relative;display:block;border-radius:1.65vw;box-shadow:inset 0 0 0 1px rgba(255,255,255,.19),0 1vw 3vw rgba(0,0,0,.3);text-align:center;outline:none;transition:transform .17s ease-out}
+.tile:after{content:"";position:absolute;top:-.65vw;bottom:-.65vw;left:-.65vw;right:-.65vw;border:.26vw solid transparent;border-radius:2.25vw}
+.tile:focus{transform:scale(1.046);z-index:1}
+.tile:focus:after{border-color:white;box-shadow:0 .2vw 1.7vw rgba(255,255,255,.14)}
+.tile:active{transform:scale(.99)}
+.video{background:radial-gradient(ellipse at 50% 16%,#942337 0%,#57152a 45%,#220d1b 100%)}
+.cinema{background:radial-gradient(ellipse at 50% 16%,#945029 0%,#562a1a 45%,#231719 100%)}
+.play{background:radial-gradient(ellipse at 50% 16%,#275aba 0%,#142f74 45%,#0a1435 100%)}
+.art{position:absolute;left:0;width:100%;top:13%;height:52%;display:flex;align-items:center;justify-content:center}
+.art svg{width:38%;filter:drop-shadow(0 .65vw .95vw rgba(0,0,0,.2))}
+.cinema svg{width:39%}.play svg{width:47%}
+.name{position:absolute;left:0;width:100%;bottom:16%;font-weight:bold;font-size:2.05vw;letter-spacing:-.055vw}
+footer{bottom:6.5%;justify-content:center;color:#dae3f5;font-size:1.22vw}
+footer>span,#full{margin:0 1vw}
+footer b{display:inline-block;text-align:center;font-size:1.7vw;line-height:1.55vw;border:1px solid #8b9bae;border-radius:.4vw;width:1.82vw;height:1.83vw;margin-right:.32vw}
+footer b:last-child,#full svg{margin-right:.62vw}
+footer b.ok{font-size:.99vw;width:2.7vw;line-height:1.72vw}
+#full{padding:.5vw .8vw;border-radius:.45vw}
+#full svg{width:1.6vw}
+#full:focus,section button:focus{outline:.23vw solid white;outline-offset:.18vw}
+#overlay{position:fixed;inset:0;top:0;right:0;bottom:0;left:0;z-index:5;background:rgba(3,6,17,.88);display:flex;align-items:center;justify-content:center}
+section{width:49vw;text-align:center;padding:3vw 3.5vw;background:#101e36;border-radius:1.6vw;border:1px solid #3d5680}
+.label{color:#83f3de;letter-spacing:.24vw;font-weight:bold;font-size:1.08vw}
+h1{font-size:2.75vw;letter-spacing:-.08vw;margin:1vw 0}
+p{line-height:1.45;color:#dae4f6;margin:1vw 0}
+#remember{font-size:1.15vw;margin:2vw 0 .8vw;color:#a7bcd4}
+#ports{justify-content:center}
+section button{font-size:1.35vw;border-radius:.6vw;margin:.45vw;padding:.93vw 1.5vw;background:#24395b}
+section button[aria-pressed=true]{color:#09192d;background:#88f6dc;font-weight:bold}
+#close{background:none;margin-top:1.3vw}
+@media (min-aspect-ratio:2/1){main{left:15%;width:70%}.tile{height:16vw}}
+@media (orientation:portrait){header{top:4%}.brand{font-size:5vw}.brand svg{width:7vw}.time,#clock{font-size:3vw}main{top:49%;flex-direction:column;height:70%}.tile{width:84%;height:30%;border-radius:3vw}.art svg,.cinema svg,.play svg{height:90%;width:auto}.name{font-size:4.5vw;bottom:9%}footer{font-size:3vw}footer>span{display:none}#full svg{width:4vw}section{width:88vw;padding:6vw}h1{font-size:6vw}p,section button{font-size:3.6vw}#remember,.label{font-size:3vw}section button{padding:3vw}#close{margin-top:4vw}}
+@media (prefers-reduced-motion:reduce){.tile{transition:none}}
